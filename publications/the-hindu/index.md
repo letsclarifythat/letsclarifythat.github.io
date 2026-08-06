@@ -75,4 +75,22 @@ show_tile: false
 			</div>
 		</div>
 	</section>
+
+	<section>
+		<a class="image">
+			<img src="{% link assets/images/The-Hindu (4).png %}" alt="Snapshot of news article" style="object-fit:cover; object-position:top center;" />
+		</a>
+		<div class="content">
+			<div class="inner">
+				<header class="major">
+					<h3>How breast milk programmes a baby’s long-term health and why India must improve its breastfeeding numbers</h3>
+				</header>
+				<p>This short feature explains how breast milk is anything but just nutrition. It is a customised feed that not only nourishes an infant but also seeds and programmes the developing gut, thereby influencing long-term health. </p>
+				<ul class="actions">
+					<li><a href="https://www.thehindu.com/sci-tech/health/how-breast-milk-programmes-a-babys-long-term-health-and-why-india-must-improve-its-breastfeeding-numbers/article71284967.ece" class="button" target="_blank" 
+       rel="noopener">Read more</a></li>
+				</ul>
+			</div>
+		</div>
+	</section>
 	</section>
