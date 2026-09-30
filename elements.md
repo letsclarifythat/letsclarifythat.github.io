@@ -28,7 +28,7 @@ nav-menu: true
 
 <p>While I’ve moved beyond the traditional classroom, my passion for simplifying biology has remained constant. Over the years, I’ve developed the skills needed to make science—especially biology—engaging and accessible to a wider audience.</p>
 
-<p>In 2024–25, I interned remotely with <a href="https://www.klarity.health/About/" target="_blank">Klarity</a>, a UK-based health-tech company, as a healthcare article writer and editor to sharpen my science communication skills. Today, I’m an aspiring science communicator, using both writing and illustration to bridge the gap between complex science and everyday understanding.</p>		
+<p>In 2024–25, I interned remotely with <a href="https://www.klarity.health/About/" target="_blank">Klarity</a>, a UK-based health-tech company, as a healthcare article writer and editor to sharpen my science communication skills. Today, I’m a science communicator, using both writing and illustration to bridge the gap between complex science and everyday understanding.</p>		
 
 <p>When I’m not glued to my laptop on weekdays, one’ll likely find me tidying up the house or experimenting in the kitchen. Weekends are for gardening, long exploratory walks, and trying out new cuisines with my husband. On rainy days, I enjoy curling up on the sofa with a good novel.
    </p>
