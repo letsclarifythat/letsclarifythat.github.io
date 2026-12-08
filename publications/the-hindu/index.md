@@ -93,4 +93,22 @@ show_tile: false
 			</div>
 		</div>
 	</section>
+
+	<section>
+		<a class="image">
+			<img src="{% link assets/images/The-Hindu (5).png %}" alt="Snapshot of news article" style="object-fit:cover; object-position:top center;" />
+		</a>
+		<div class="content">
+			<div class="inner">
+				<header class="major">
+					<h3>What intestinal gas can tell us about our gastrointestinal health</h3>
+				</header>
+				<p>This short feature informs about intestinal gases, their functions in the gut, and their link to digestive symptoms. It also explores how intestinal gases can serve as markers of gut microbial activity and gastrointestinal health, while highlighting ongoing research in this area. </p>
+				<ul class="actions">
+					<li><a href="https://www.thehindu.com/sci-tech/health/what-intestinal-gas-can-tell-us-about-our-gastrointestinal-health/article71558759.ece" class="button" target="_blank" 
+       rel="noopener">Read more</a></li>
+				</ul>
+			</div>
+		</div>
+	</section>
 	</section>
