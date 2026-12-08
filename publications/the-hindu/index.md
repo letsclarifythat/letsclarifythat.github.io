@@ -111,4 +111,22 @@ show_tile: false
 			</div>
 		</div>
 	</section>
+
+	<section>
+		<a class="image">
+			<img src="{% link assets/images/The-Hindu (6).png %}" alt="Snapshot of news article" style="object-fit:cover; object-position:top center;" />
+		</a>
+		<div class="content">
+			<div class="inner">
+				<header class="major">
+					<h3>Gut microbiota and early puberty: is there a link?</h3>
+				</header>
+				<p>This short feature explores the possible role of the gut microbiota in modulating pubertal timing.</p>
+				<ul class="actions">
+					<li><a href="https://www.thehindu.com/sci-tech/health/gut-microbiota-and-early-puberty-is-there-a-link/article71715307.ece" class="button" target="_blank" 
+       rel="noopener">Read more</a></li>
+				</ul>
+			</div>
+		</div>
+	</section>
 	</section>
